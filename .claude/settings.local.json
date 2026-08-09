@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(py -c \"print\\('found'\\)\")",
+      "Bash(python3 -c \"print\\('found'\\)\")",
+      "WebFetch(domain:www.riverbankcomputing.com)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('chat_window.py', doraise=True\\); print\\('Syntax OK'\\)\")",
+      "Bash(where python *)",
+      "Bash(where python3 *)",
+      "Read(//c//**)",
+      "Bash(C:/Users/01/AppData/Local/Programs/Python/Python314/python.exe *)",
+      "Bash(gh auth *)",
+      "Bash(where gh *)",
+      "Bash(git *)",
+      "Bash(\"C:/Users/01/AppData/Local/GitHubDesktop/bin/github.bat\" --version)"
+    ]
+  }
+}
